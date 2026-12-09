@@ -7,7 +7,9 @@ GitLab MR на базе Cursor).
 
 Источник сжатого контекста: [`docs/_ai/`](docs/_ai/README.md). Порядок чтения и
 карта на полную документацию — в [`docs/_ai/README.md`](docs/_ai/README.md).
-Полная дока — [`docs/`](docs/README.md). Статус задач — Kaiten / MR; фазы — [`docs/01-concepts/roadmap.md`](docs/01-concepts/roadmap.md).
+Полная дока — [`docs/`](docs/README.md). Статус задач — Kaiten / MR; долгая карта — [`docs/01-concepts/roadmap.md`](docs/01-concepts/roadmap.md).
+
+Текущая веха GSD — [`.planning/ROADMAP.md`](.planning/ROADMAP.md): сначала спецификация фазы, потом план, потом красный тест. Фаза 1 уже описана в [`.planning/phases/01-nadezhnost/01-SPEC.md`](.planning/phases/01-nadezhnost/01-SPEC.md).
 
 ## Команды (см. `tech-stack.md`)
 
