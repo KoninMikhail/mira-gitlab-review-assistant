@@ -13,6 +13,7 @@ deploy/xray/config.json
 
 # Ephemeral workspaces / runtime artifacts
 .mira/
+graphify-out/
 *.log
 
 # OS / editor
