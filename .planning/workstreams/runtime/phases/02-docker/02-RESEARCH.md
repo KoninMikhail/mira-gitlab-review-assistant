@@ -373,17 +373,13 @@ const child = spawn('git', args, {
 
 **Если A1 закрыт к моменту планирования:** таблица пустеет по этой строке, в план пишутся конкретные имена из кода.
 
-## Open Questions
+## Open Questions (RESOLVED)
 
 1. **Как именно фаза 1 назовёт ключ и адрес модели?**
-   - What we know: сейчас `loadConfig()` требует `CURSOR_API_KEY`, `GITLAB_BASE_URL`, `GITLAB_TOKEN`, `KAITEN_BASE_URL`, `KAITEN_TOKEN`. Адрес OpenRouter и имя переменных фаза 1 оставила на своё усмотрение. Модель сегодня в YAML (`deploy/config.example.yml`, поле `model`).
-   - What's unclear: строковые имена после фазы 1. Планов фазы 1 в дереве ещё нет.
-   - Recommendation: план 02-02 не содержит выдуманного имени. Первый шаг плана — прочитать `required()` в `src/config/index.ts` и `.env.example` и прокинуть ровно этот набор. Стабильны и уже известны четыре переменные GitLab/Kaiten. `CURSOR_API_KEY` и `CURSOR_AGENT_BIN` в compose быть не должно.
+   - Resolved: `LLM_API_KEY`, `LLM_MODEL`, `LLM_BASE_URL`. `CURSOR_API_KEY` в compose не остаётся.
 
 2. **Можно ли собрать образ на этой машине?**
-   - What we know: клиент Compose v5.3.1 есть, `docker compose config` работает без демона. Демон Docker Desktop на 2026-12-09 не запущен (`npipe:////./pipe/dockerDesktopLinuxEngine` отсутствует).
-   - What's unclear: будет ли демон к моменту исполнения.
-   - Recommendation: приёмка по умолчанию — файлы и `compose config`. `docker build` — дополнительная проверка, когда демон есть. Секреты для сборки не нужны.
+   - Resolved: живой `docker build` не входит в обязательный гейт. Приёмка — файловые тесты и `docker compose config`.
 
 ## Environment Availability
 
