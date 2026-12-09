@@ -26,8 +26,6 @@
     "research_before_questions": false,
     "discuss_mode": "discuss",
     "skip_discuss": false,
-    "use_worktrees": true,
-    "worktree_skip_hooks": false,
     "code_review": true,
     "code_review_depth": "standard",
     "tdd_mode": true,

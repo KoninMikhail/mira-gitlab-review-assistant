@@ -78,7 +78,7 @@ Webhook и ChatOps ставят задачу через `void queue.enqueue` и 
 
 ## Interview Log
 
-Пользователь просил подготовить проект к работе и вести её через спецификацию и TDD. Отдельного интервью не было: решения взяты из `.planning/REQUIREMENTS.md` и `.planning/codebase/CONCERNS.md`.
+Пользователь просил подготовить проект к работе и вести её через спецификацию и TDD. Отдельного интервью не было: решения взяты из `.planning/workstreams/v1/REQUIREMENTS.md` и `.planning/codebase/CONCERNS.md`.
 
 | Round | Perspective     | Question summary              | Decision locked |
 |-------|-----------------|-------------------------------|-----------------|

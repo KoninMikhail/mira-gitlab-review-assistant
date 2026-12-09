@@ -9,7 +9,7 @@ GitLab MR на базе Cursor).
 карта на полную документацию — в [`docs/_ai/README.md`](docs/_ai/README.md).
 Полная дока — [`docs/`](docs/README.md). Статус задач — Kaiten / MR; долгая карта — [`docs/01-concepts/roadmap.md`](docs/01-concepts/roadmap.md).
 
-Текущая веха GSD — [`.planning/ROADMAP.md`](.planning/ROADMAP.md): сначала спецификация фазы, потом план, потом красный тест. Фаза 1 уже описана в [`.planning/phases/01-nadezhnost/01-SPEC.md`](.planning/phases/01-nadezhnost/01-SPEC.md).
+Текущая веха GSD — workstream `v1` (`--ws v1`): [`.planning/workstreams/v1/ROADMAP.md`](.planning/workstreams/v1/ROADMAP.md). Сначала спецификация фазы, потом план, потом красный тест. Фаза 1 уже описана в [`.planning/workstreams/v1/phases/01-nadezhnost/01-SPEC.md`](.planning/workstreams/v1/phases/01-nadezhnost/01-SPEC.md).
 
 ## Команды (см. `tech-stack.md`)
 
